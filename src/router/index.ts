@@ -17,11 +17,6 @@ const router = createRouter({
       // which is lazy-loaded when the route is visited.
       component: () => import('../views/AboutView.vue'),
     },
-    {
-      path: '/dock-sample',
-      name: 'dock-sample',
-      component: () => import('../views/DockSampleView.vue'),
-    },
   ],
 })
 
