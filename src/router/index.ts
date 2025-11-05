@@ -17,6 +17,22 @@ const router = createRouter({
       // which is lazy-loaded when the route is visited.
       component: () => import('../views/AboutView.vue'),
     },
+    {
+      path: '/chart',
+      name: 'chart',
+      // route level code-splitting
+      // this generates a separate chunk (Chart.[hash].js) for this route
+      // which is lazy-loaded when the route is visited.
+      component: () => import('../views/ChartView.vue'),
+    },
+    {
+      path: '/lumino',
+      name: 'lumino',
+      // route level code-splitting
+      // this generates a separate chunk (Lumino.[hash].js) for this route
+      // which is lazy-loaded when the route is visited.
+      component: () => import('../views/LuminoView.vue'),
+    },
   ],
 });
 

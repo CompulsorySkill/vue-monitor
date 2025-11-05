@@ -21,7 +21,7 @@
     "@lumino/commands": "^2.3.2",
     "@lumino/coreutils": "^2.2.1",
     "@lumino/widgets": "^2.7.1",
-    "lightweight-charts": "^5.0.9",
+    "highcharts": "^12.4.0",
     "two.js": "^0.8.21",
     "vue": "^3.5.22",
     "vue-router": "^4.6.3"
